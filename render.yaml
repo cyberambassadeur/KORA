@@ -1,0 +1,58 @@
+# Déploiement gratuit sur Render (Blueprint). Les secrets se saisissent dans le tableau de bord Render.
+services:
+  - type: web
+    name: kora
+    runtime: python
+    plan: free
+    # Construit l'index des manuels ; crée aussi les comptes de démonstration si leurs mots de passe sont saisis.
+    buildCommand: pip install -r requirements.txt && python -m rag.ingest && if [ -n "$DEMO_ADMIN_PASS" ]; then python scripts/seed_demo_users.py; fi
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: LLM_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: LLM_MODEL
+        value: openai/gpt-oss-20b
+      - key: LLM_REASONING_EFFORT
+        value: low
+      - key: APP_NAME
+        value: Kora
+      - key: MATIERE
+        value: Economics
+      - key: NIVEAU
+        value: S4
+      - key: LANGUE
+        value: anglais
+      - key: LANGUE_DOCUMENTS
+        value: anglais
+      - key: REWRITE_QUERY
+        value: "true"
+      - key: TRANSLATOR
+        value: llm
+      - key: JWT_EXPIRES_HOURS
+        value: "12"
+      - key: AUTH_REQUIRED
+        value: "true"
+      - key: ALLOW_SELF_REGISTER
+        value: "true"
+      - key: OFFLINE_CHAPTER_COUNT
+        value: "8"
+      - key: LLM_API_KEY
+        sync: false
+      # Créés automatiquement par Render (longues chaînes secrètes) : rien à saisir.
+      - key: APP_API_KEY
+        generateValue: true
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      # Facultatif : mots de passe des comptes admin_demo, teacher_demo et student_demo
+      # (8 caractères minimum avec une lettre, un chiffre et un symbole). Laissez vide pour ne pas les créer.
+      - key: DEMO_ADMIN_PASS
+        sync: false
+      - key: DEMO_TEACHER_PASS
+        sync: false
+      - key: DEMO_STUDENT_PASS
+        sync: false

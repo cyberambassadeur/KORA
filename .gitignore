@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+index/
+.pytest_cache/
+
+*.db
+
+# résultats d'essais locaux (non publiés) et dépendances JS éventuelles
+eval/results/local_*
+node_modules/
+.env
+__pycache__/

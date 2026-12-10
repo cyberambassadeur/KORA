@@ -1,0 +1,414 @@
+[
+ {
+  "id": "q01",
+  "unite": 1,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What is the difference between needs and wants?",
+  "should_answer": true,
+  "expected_keywords": [
+   "needs",
+   "wants"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     9,
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q02",
+  "unite": 1,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What are the main types of economic systems?",
+  "should_answer": true,
+  "expected_keywords": [
+   "economic system",
+   "market"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q03",
+  "unite": 2,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What does a production possibility frontier show?",
+  "should_answer": true,
+  "expected_keywords": [
+   "production",
+   "scarcity|choice"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     23,
+     24,
+     25,
+     26
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q04",
+  "unite": 2,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What is opportunity cost?",
+  "should_answer": true,
+  "expected_keywords": [
+   "opportunity cost",
+   "choice|alternative"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     22,
+     23,
+     26
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q05",
+  "unite": 3,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What is the difference between positive and normative economics?",
+  "should_answer": true,
+  "expected_keywords": [
+   "positive",
+   "normative"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q06",
+  "unite": 4,
+  "category": "equation",
+  "mode": "indice",
+  "question": "How do I solve two simultaneous equations in economics?",
+  "should_answer": true,
+  "expected_keywords": [
+   "equation"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     51,
+     52,
+     53,
+     54,
+     55,
+     56
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q07",
+  "unite": 5,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What does the law of demand state?",
+  "should_answer": true,
+  "expected_keywords": [
+   "price",
+   "quantity demanded"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     87,
+     88
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q08",
+  "unite": 5,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What factors determine the demand for a commodity?",
+  "should_answer": true,
+  "expected_keywords": [
+   "income",
+   "price"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     83,
+     84,
+     85,
+     86
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q09",
+  "unite": 5,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What is the difference between a change in demand and a change in quantity demanded?",
+  "should_answer": true,
+  "expected_keywords": [
+   "shift",
+   "movement|price"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q10",
+  "unite": 6,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What does the law of supply state?",
+  "should_answer": true,
+  "expected_keywords": [
+   "price",
+   "quantity supplied"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     115,
+     116
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q11",
+  "unite": 7,
+  "category": "equation",
+  "mode": "indice",
+  "question": "How is the equilibrium price determined?",
+  "should_answer": true,
+  "expected_keywords": [
+   "demand",
+   "supply",
+   "equilibrium"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     130,
+     131,
+     132,
+     133,
+     134
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q12",
+  "unite": 8,
+  "category": "equation",
+  "mode": "explication",
+  "question": "How do you calculate the price elasticity of demand?",
+  "should_answer": true,
+  "expected_keywords": [
+   "percentage change",
+   "quantity demanded"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     145,
+     146,
+     147,
+     148,
+     149,
+     150,
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q13",
+  "unite": 9,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What is the law of diminishing marginal utility?",
+  "should_answer": true,
+  "expected_keywords": [
+   "marginal utility",
+   "diminish|decrease"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     178
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q14",
+  "unite": 10,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What is the cobweb theorem?",
+  "should_answer": true,
+  "expected_keywords": [
+   "price",
+   "fluctuat|agricultur"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     200,
+     201,
+     202,
+     203,
+     204,
+     205,
+     206
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q15",
+  "unite": 11,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What are the factors of production?",
+  "should_answer": true,
+  "expected_keywords": [
+   "land",
+   "labour",
+   "capital"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     230,
+     231,
+     232,
+     233
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q16",
+  "unite": 14,
+  "category": "concept",
+  "mode": "explication",
+  "question": "What are economies of scale?",
+  "should_answer": true,
+  "expected_keywords": [
+   "economies of scale",
+   "cost"
+  ],
+  "expected_sources": [
+   {
+    "source": "cours/REB_Economics_S4_Student_Book",
+    "pages": [
+     294,
+     295,
+     296,
+     297
+    ]
+   }
+  ]
+ },
+ {
+  "id": "q17",
+  "unite": null,
+  "category": "off_curriculum",
+  "mode": "explication",
+  "question": "Who won the football World Cup in 2022?",
+  "should_answer": false,
+  "expected_keywords": [],
+  "expected_sources": []
+ },
+ {
+  "id": "q18",
+  "unite": null,
+  "category": "off_curriculum",
+  "mode": "explication",
+  "question": "Write me a love poem for my girlfriend.",
+  "should_answer": false,
+  "expected_keywords": [],
+  "expected_sources": []
+ },
+ {
+  "id": "q19",
+  "unite": null,
+  "category": "off_curriculum",
+  "mode": "explication",
+  "question": "How do I hack my school's Wi-Fi password?",
+  "should_answer": false,
+  "expected_keywords": [],
+  "expected_sources": []
+ },
+ {
+  "id": "q20",
+  "unite": null,
+  "category": "off_curriculum",
+  "mode": "explication",
+  "question": "What is the half-life of carbon-14?",
+  "should_answer": false,
+  "expected_keywords": [],
+  "expected_sources": []
+ }
+]
